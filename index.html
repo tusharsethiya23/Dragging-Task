@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragggin Todo list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+   <main>
+     <section>
+        <nav>
+            <h2>Kanban</h2>
+            <button id="toggle-add-task" >Add new Task</button>
+        </nav>
+        <div class="boxes" >
+            <div id="todo" class="box todo">
+                <div class="headings">
+                    <p class="title">To Do</p>
+                    <p class="count">count</p>
+                </div>
+
+            </div>
+            <div id="progress" class="box progress ">
+                <div class="headings">
+                    <p class="title">In Progress</p>
+                    <p class="count">count</p>
+                </div>
+                
+                
+            </div>
+            <div id="done" class="box done ">
+                <div class="headings">
+                    <p class="title">Done</p>
+                    <p class="count">count</p>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal">
+        <div id="overlay"></div>
+        <div id="modal-box" >
+            <input id="task-title" type="text" placeholder=" Task Title" >
+            <textarea rows="3" name="" id="task-desc" placeholder="Task Description..."></textarea>
+            <button id="add-task" >Add Task</button>
+        </div>
+    </div>
+   </main>
+    <script src="script.js"></script>
+</body>
+</html>
